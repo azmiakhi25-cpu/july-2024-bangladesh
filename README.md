@@ -1,23 +1,22 @@
-# July 2024 in Bangladesh — জুলাই ২০২৪
+# জুলাই ২০২৪ বাংলাদেশে
 
-Open date-and-time archive of July 2024 in Bangladesh: quota reform movement timeline, freely licensed photos, videos, news, reports/documents and source directory.
+জুলাই ২০২৪-এ বাংলাদেশের তারিখ ও সময় ধরে সাজানো খোলা আর্কাইভ: কোটা সংস্কার আন্দোলনের ঘটনাপঞ্জি, মুক্ত লাইসেন্সের ছবি, ভিডিও, সংবাদ, প্রতিবেদন/নথি ও উৎসের তালিকা।
 
 **Live site:** https://azmiakhi25-cpu.github.io/july-2024-bangladesh/
 
-## Contents (209 entries)
-- 83 timeline entries (5 June background, 1–31 July, 1–5 August epilogue)
-- 34 photos (Wikimedia Commons, credit + licence/file page)
-- 23 videos (embedded/linked to original channels)
-- 43 news / reports / documents
-- 26 archive & source-directory links
+## ভিতরে যা আছে (২০৯টি entry)
+- ৮৩টি ঘটনা (৫ জুনের পটভূমি, ১–৩১ জুলাই, ১–৫ আগস্ট উপসংহার)
+- ৩৪টি ছবি (Wikimedia Commons, কৃতিত্ব + লাইসেন্স/ফাইল পাতা)
+- ২৩টি ভিডিও (মূল চ্যানেল থেকে embed/লিংক)
+- ৪৩টি সংবাদ / প্রতিবেদন / নথি
+- ২৬টি আর্কাইভ ও উৎসের লিংক
 
-Times are Asia/Dhaka where a source gives a time; otherwise marked not verified. Casualty figures stay attributed to their source.
+সময় এশিয়া/ঢাকা — যেখানে উৎসে সময় আছে; না থাকলে “সময় যাচাই করা হয়নি”। মৃত্যুর সংখ্যা উৎস অনুযায়ী আলাদা করে দেওয়া।
 
-## Contribute
-Missing a photo, video, news link or exact time? Open an issue or pull request with:
-date, time (Asia/Dhaka), place, title, source URL, and — for your own private photo/video — your permission/licence to publish.
+## অবদান রাখুন
+কোনো ছবি, ভিডিও, সংবাদের লিংক বা exact সময় বাদ পড়েছে? Issue বা pull request খুলুন — তারিখ, সময় (এশিয়া/ঢাকা), স্থান, শিরোনাম, উৎসের URL, আর নিজের ব্যক্তিগত ছবি/ভিডিও হলে প্রকাশের অনুমতি/লাইসেন্সসহ।
 
-Private material is only added with the owner's permission. Copyrighted press material is linked, not copied.
+ব্যক্তিগত উপাদান শুধু মালিকের অনুমতিতেই যোগ হয়। কপিরাইটযুক্ত প্রেস উপাদান কপি না করে লিংক দেওয়া হয়।
 
-## Data
-`data/archive.json` is the machine-readable archive. `research/*.txt` are the pipe-separated source lists; run `python3 build_data.py` to rebuild `data/data.js`.
+## ডেটা
+`data/archive.json` মেশিন-পাঠযোগ্য আর্কাইভ। `research/bn-*.txt` বাংলায় সাজানো উৎস তালিকা (মূল ইংরেজি `research/*.txt`-ও আছে); `python3 build_data.py` চালালে `data/data.js` আবার তৈরি হয়।
