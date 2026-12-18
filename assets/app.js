@@ -1,10 +1,10 @@
-const D = window.ARCHIVE || {events:[],photos:[],videos:[],news:[],sources:[]};
+const D = window.ARCHIVE || {events:[],photos:[],videos:[],news:[],sources:[],hasina:[]};
 const $ = s => document.querySelector(s);
 const esc = s => String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtDate = d => { if(!d) return ''; const x=new Date(d+'T00:00:00'); return x.toLocaleDateString('bn-BD',{weekday:'short',day:'numeric',month:'long',year:'numeric'}); };
 
 function stats(){
-  const items=[[D.events.length,'টি ঘটনা'],[D.photos.length,'টি ছবি'],[D.videos.length,'টি ভিডিও'],[D.news.length,'টি সংবাদ/প্রতিবেদন'],[D.sources.length,'টি উৎস']];
+  const items=[[D.events.length,'টি ঘটনা'],[D.photos.length,'টি ছবি'],[D.videos.length,'টি ভিডিও'],[D.news.length,'টি সংবাদ/প্রতিবেদন'],[D.sources.length,'টি উৎস'],[(D.hasina||[]).length,'টি হাসিনা-আমলের entry']];
   $('#stats').innerHTML = items.map(([n,l])=>`<div class="stat"><b>${n.toLocaleString('bn-BD')}</b><span>${l}</span></div>`).join('');
 }
 function dayOptions(){
@@ -48,6 +48,17 @@ function render(){
     <h3><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h3>
     <p>${esc(n.summary||'')}</p><p class="meta">${esc(n.source||'')}</p></article>`).join('')
     ||'<p class="lead">কোনো সংবাদ/প্রতিবেদন মিলল না।</p>';
+
+  const hs=(D.hasina||[]).filter(match).slice().sort((a,b)=>a.date.localeCompare(b.date));
+  let hh='',hlast='';
+  for(const e of hs){
+    const yr=e.date.slice(0,4);
+    if(yr!==hlast){hh+=`<h3 class="day">${yr.replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d])} সাল</h3>`;hlast=yr;}
+    hh+=`<article class="row"><span class="tag">${esc(e.category)}</span><span class="tag">${esc(e.evidence)}</span><span class="tag">${esc(e.date)}</span>
+    <h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+    <p>${esc(e.summary||'')}</p><p class="meta">প্রমাণ/উৎস: ${esc(e.source||'')}</p></article>`;
+  }
+  $('#hasinaList').innerHTML=hh||'<p class="lead">কোনো entry মিলল না।</p>';
 
   $('#sourceList').innerHTML=D.sources.filter(match).map(s=>`
     <article class="row"><span class="tag">${esc(s.kind||'আর্কাইভ')}</span>
